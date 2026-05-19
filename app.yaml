@@ -1,0 +1,16 @@
+runtime: nodejs20
+env: standard
+
+# App Engine runs "npm start" by default.
+# The project's package.json root already has a start script.
+
+handlers:
+  - url: /.*
+    script: auto
+    secure: always
+
+# Note: Add your environment variables in the Google Cloud Console or via gcloud deployment
+# env_variables:
+#   GOOGLE_SHEET_ID: "your-sheet-id"
+#   GOOGLE_CLIENT_EMAIL: "your-service-account-email"
+#   GOOGLE_PRIVATE_KEY: "your-private-key"
