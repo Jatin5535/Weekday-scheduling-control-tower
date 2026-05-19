@@ -10,7 +10,5 @@ handlers:
     secure: always
 
 # Note: Add your environment variables in the Google Cloud Console or via gcloud deployment
-# env_variables:
-#   GOOGLE_SHEET_ID: "your-sheet-id"
-#   GOOGLE_CLIENT_EMAIL: "your-service-account-email"
-#   GOOGLE_PRIVATE_KEY: "your-private-key"
+env_variables:
+  GOOGLE_SHEET_ID: "1fRldchXzzRSi4LlfT54vypM-6XWWqyjGvumR8cFHgvw"

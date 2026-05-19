@@ -26,7 +26,10 @@ export async function getSheetsClient() {
       ['https://www.googleapis.com/auth/spreadsheets']
     );
   } else {
-    return null;
+    // Fallback to Application Default Credentials (for App Engine / Cloud Run)
+    auth = new google.auth.GoogleAuth({
+      scopes: ['https://www.googleapis.com/auth/spreadsheets'],
+    });
   }
 
   sheetsClient = google.sheets({ version: 'v4', auth });
